@@ -23,7 +23,7 @@ public class BoardController {
             @RequestBody CreateBoardRequestDto createBoardRequestDto
     ) {
         boardService.create(createBoardRequestDto);
-        return ResponseEntity.ok().build();
+        return ResponseEntity.noContent().build();
     }
 
     @GetMapping("/{boardId}")
