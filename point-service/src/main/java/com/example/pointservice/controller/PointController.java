@@ -12,7 +12,7 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 @RequestMapping("/points")
 public class PointController {
-    private final PointService pointService;
+    private final PointService  pointService;
 
     public PointController(PointService pointService) {
         this.pointService = pointService;

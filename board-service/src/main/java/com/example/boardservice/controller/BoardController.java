@@ -28,13 +28,15 @@ public class BoardController {
 
     @GetMapping("/{boardId}")
     public ResponseEntity<BoardResponseDto> getBoard(@PathVariable Long boardId) {
-        BoardResponseDto boardResponseDto = boardService.getBoard(boardId);
+//        BoardResponseDto boardResponseDto = boardService.getBoard(boardId);
+        BoardResponseDto boardResponseDto = boardService.getBoard2(boardId);
         return ResponseEntity.ok(boardResponseDto);
     }
 
     @GetMapping()
     public ResponseEntity<List<BoardResponseDto>> getBoards() {
-        List<BoardResponseDto> boardResponseDtos = boardService.getBoards();
+//        List<BoardResponseDto> boardResponseDtos = boardService.getBoards();
+        List<BoardResponseDto> boardResponseDtos = boardService.getBoards2();
         return ResponseEntity.ok(boardResponseDtos);
     }
 }

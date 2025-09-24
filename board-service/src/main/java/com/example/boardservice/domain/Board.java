@@ -11,6 +11,12 @@ public class Board {
     private Long boardId;
     private String title;
     private String content;
+
+    @ManyToOne
+    @JoinColumn(name = "user_id", insertable = false, updatable = false)
+    private User user;
+
+    @Column(name = "user_id")
     private Long userId;
 
     public Board() { }
@@ -35,5 +41,9 @@ public class Board {
 
     public Long getUserId() {
         return userId;
+    }
+
+    public User getUser() {
+        return user;
     }
 }
