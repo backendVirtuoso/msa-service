@@ -67,6 +67,11 @@ public class UserService {
         user.addActivityScore(addActivityScoreRequestDto.getScore());
 
         userRepository.save(user);
+
+        // 10초 대기
+        try {
+            Thread.sleep(10000);
+        } catch (Exception e) { }
     }
 }
 
