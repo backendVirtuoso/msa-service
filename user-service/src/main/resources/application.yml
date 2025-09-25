@@ -23,3 +23,6 @@ spring:
 client:
   point-service:
     url: http://localhost:8082
+
+jwt:
+  secret: aicode-secret-0812-1113-1234-1234
