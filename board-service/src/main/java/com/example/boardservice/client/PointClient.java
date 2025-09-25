@@ -21,7 +21,7 @@ public class PointClient {
         DeductPointsRequestDto deductPointsRequestDto = new DeductPointsRequestDto(userId, amount);
 
         this.restClient.post()
-                .uri("/points/deduct")
+                .uri("/internal/points/deduct")
                 .contentType(MediaType.APPLICATION_JSON)
                 .body(deductPointsRequestDto)
                 .retrieve()
@@ -32,7 +32,7 @@ public class PointClient {
         AddPointsRequestDto addPointsRequestDto = new AddPointsRequestDto(userId, amount);
 
         this.restClient.post()
-                .uri("/points/add")
+                .uri("/internal/points/add")
                 .contentType(MediaType.APPLICATION_JSON)
                 .body(addPointsRequestDto)
                 .retrieve()
